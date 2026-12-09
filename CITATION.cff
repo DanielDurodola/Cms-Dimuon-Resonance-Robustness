@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, cite the authors and the original CMS data."
+title: "Cross-Resonance Robustness and Selection-Induced Spectral Distortions in Dimuon Reconstruction Using CMS Open Data"
+authors:
+  - family-names: Uzoeshi
+    given-names: Chibueze
+  - family-names: Durodola
+    given-names: Daniel
+version: 0.1.0

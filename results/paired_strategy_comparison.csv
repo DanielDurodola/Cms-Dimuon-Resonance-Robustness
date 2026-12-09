@@ -1,0 +1,5 @@
+resonance,comparison,paired_repetitions,mean_difference,median_difference,ci_95_lower,ci_95_upper,fraction_better_than_universal,fraction_equivalent
+rho_omega,resonance_specific_minus_universal,2000,0.004728259911497822,0.004072215701390602,-0.039033161257840135,0.048746031020678704,0.586,0.0
+rho_omega,mass_scaled_minus_universal,2000,0.0,0.0,0.0,0.0,0.0,1.0
+Jpsi,resonance_specific_minus_universal,2000,0.0,0.0,0.0,0.0,0.0,1.0
+Jpsi,mass_scaled_minus_universal,2000,-0.004207845085940748,-0.004553300264299565,-0.02688879036019499,0.01933808737675962,0.345,0.0

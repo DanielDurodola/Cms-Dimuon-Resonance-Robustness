@@ -1,0 +1,13 @@
+trigger,known_os_candidates,os_candidates,unique_os_events
+HLT_DoubleMu4_LowMassNonResonantTrk_Displaced,1277785,947864,767569
+HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL,1277785,14394,9586
+HLT_Mu17_TrkIsoVVL_Mu8_TrkIsoVVL_DZ,1277785,11830,8050
+HLT_DoubleMu4_3_Bs,1277785,4662,3412
+HLT_IsoMu24,1277785,4415,3226
+HLT_DoubleMu4_PsiPrimeTrk_Displaced,1277785,1218,931
+HLT_DoubleMu4_JpsiTrk_Displaced,1277785,1208,496
+HLT_Mu7p5_L2Mu2_Jpsi,1277785,872,695
+HLT_Mu16_TkMu0_dEta18_Phi,1277785,483,382
+HLT_DoubleMu4_3_Jpsi_Displaced,1277785,308,132
+HLT_Mu16_TkMu0_dEta18_Onia,1277785,169,99
+HLT_Mu7p5_L2Mu2_Upsilon,1277785,53,25

@@ -1,0 +1,13 @@
+{
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "packages": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scipy": "1.16.3",
+        "matplotlib": "3.10.0",
+        "awkward": "2.15.1",
+        "uproot": "5.7.9",
+        "pyarrow": "23.0.1",
+        "fsspec-xrootd": "0.5.5"
+    }
+}
